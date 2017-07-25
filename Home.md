@@ -6,10 +6,11 @@ If you want more detaila about AGL(Automotive Grande Linux), please refer to [Au
 
 The mainly topic in this wiki is how to run LTP all PASS in AGL fuego which is Automotive Grade Linux CIAT Project.
 
-Home
-Step1: Kernel related setting
-Step2: Filesystem related setting
-Step3: Jenkins build env setting
-Step4: Install LTP on target
-Step5: Network tests setting
-Users Guide
+About the wiki pages:
+* Home
+* Step1: Kernel related setting
+* Step2: Filesystem related setting
+* Step3: Jenkins build env setting
+* Step4: Install LTP on target
+* Step5: Network tests setting
+* Users Guide
