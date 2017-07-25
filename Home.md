@@ -8,15 +8,13 @@ The mainly topic in this wiki is how to run LTP all PASS in AGL fuego which is A
 ## About the wiki pages:
 > [Home](https://github.com/liuwaylong/ltp/wiki)
 * Introduced about this project.
-> [Users Guide](https://github.com/liuwaylong/ltp/wiki/Guide-for-Users)
+> [Introduction of Tests](https://github.com/liuwaylong/ltp/wiki/Introduction-of-Tests)
 * According to your wanted tests, to customize your own kernel/rootfs/etc.
-> [Step1: Kernel related setting](https://github.com/liuwaylong/ltp/wiki/Step1:-Kernel-related-setting)
+> [Reference: Configure the kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)
 * How to configure/build the kernel with yocto or cross-compile
-> [Step2: Filesystem related setting](https://github.com/liuwaylong/ltp/wiki/Step2:-Filesystem-related-setting)
-* How install the necessary Libs/Tools in the filesystem with yocto or cross-compile
-> [Step3: Jenkins build env setting](https://github.com/liuwaylong/ltp/wiki/Step3:-Jenkins-build-env-setting)
+> [Reference: Install packages](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)
+* How to install the necessary Libs/Tools in the filesystem with yocto or cross-compile
+> [Reference: Setup jenkins env](https://github.com/liuwaylong/ltp/wiki/Reference:-Setup-jenkins-env)
 * How to set the jenkins build environment(cross-compile environment which was used in AGL Fuego)
-> [Step4: Install LTP on target](https://github.com/liuwaylong/ltp/wiki/Step4:-Install-LTP-on-target)
-* How install the LTP on the target filesystem with yocto or cross-compile
-> [Step5: Network tests setting](https://github.com/liuwaylong/ltp/wiki/Step5:-Network-tests-setting)
-* How to setup the test server(test server needed for network related tests)
+> [Reference: Setup test server](https://github.com/liuwaylong/ltp/wiki/Reference:-Setup-test-server)
+* How to setup the LTP test server for those network related testcases.
