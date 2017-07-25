@@ -19,4 +19,4 @@ About the wiki pages:
 > [Step4: Install LTP on target](https://github.com/liuwaylong/ltp/wiki/Step4:-Install-LTP-on-target)
 * How install the LTP on the target filesystem with yocto or cross-compile
 > [Step5: Network tests setting](https://github.com/liuwaylong/ltp/wiki/Step5:-Network-tests-setting)
-* How to setup the test server(Network related tests need test server)
+* How to setup the test server(test server needed for network related tests)
