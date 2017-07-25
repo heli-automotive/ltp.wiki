@@ -1,4 +1,3 @@
-## Introduction of each testset 
 There are 79 testsets in LTP which exist under folder named "runtest".  
 Now, each testset was introduced in this page about the kernel configuration and necessary packages.
 
