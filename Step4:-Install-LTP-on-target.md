@@ -1,1 +1,0 @@
-Install LTP on target
