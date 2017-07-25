@@ -5,7 +5,7 @@ If you want more details about the Linux Test Project, please refer to [LTP Wiki
 If you want more details about AGL, please refer to [Automotive Grande Linux.org](https://www.automotivelinux.org/).
 The mainly topic in this wiki is how to run LTP all PASS in AGL fuego which is Automotive Grade Linux CIAT Project.
 
-# About the wiki pages:
+## About the wiki pages:
 > [Home](https://github.com/liuwaylong/ltp/wiki)
 * Introduced about this project.
 > [Users Guide](https://github.com/liuwaylong/ltp/wiki/Guide-for-Users)
