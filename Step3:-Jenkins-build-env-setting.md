@@ -1,1 +1,0 @@
-Jenkins build env setting
