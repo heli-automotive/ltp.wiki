@@ -8,3 +8,7 @@ The modules cannot be built in jenkins cross-compile env which need the kernel b
 3. TIRPC
 
 4. PM
+
+5. Syscalls
+
+6. DMA
