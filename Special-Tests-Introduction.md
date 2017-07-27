@@ -43,7 +43,7 @@ The modules cannot be built in jenkins cross-compile env which need the kernel b
 `Test End`  
 `1. $ swapoff ./swapfile`  
 
-### LTP installed on target
+### LTP installed on the target
 `Description: `  
 `　　Some test need modules which were built with LTP source code.`  
 `　　Those modules cannot be built in jenkins(cross-compile environment)`  
