@@ -7,7 +7,7 @@ There are 3 ways to rebuild the target package.
 
 ### 1. build with cross-compile  
 >   If you want to build the kernel with cross-compile, the following things will be necessary.  
->   `Cross-compile environment`  
+>   `1. Cross-compile environment`  
 
 1.1 download the source code  
 　　`$ wget https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-2.25.tar.xz`  
@@ -28,7 +28,7 @@ There are 3 ways to rebuild the target package.
 
 ### 2. build with yocto.  
 >   If you want to build the kernel with yocto, the following things will be necessary.  
->   `yocto build env`  
+>   `1. yocto build env`  
   
 1.1 build the target package directly  
 　　`$ cd $(YOCTO_ROOT)`  
