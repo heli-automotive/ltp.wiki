@@ -1,5 +1,7 @@
 There are 79 testsets in LTP which exist under folder named "runtest".  
-Now, each testset was introduced in this page about the kernel configuration and necessary packages.
+Now, each testset was introduced in this page about the kernel configuration and necessary packages.  
+If you want more, please refer to: [[PACKAGES_LIST](https://github.com/liuwaylong/ltp/wiki/T_PACKAGES_LIST)]
+ [[KERNEL_CONFIG_ALL](https://github.com/liuwaylong/ltp/wiki/T_KERNEL_CONFIG_DB)]
 
 * can  
 `CONFIG_CAN_VCAN=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)  
