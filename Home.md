@@ -14,7 +14,5 @@ The mainly topic in this wiki is how to run LTP all PASS in AGL fuego which is A
 * How to configure/build the kernel with yocto or cross-compile
 > [Reference: Install packages](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)
 * How to install the necessary Libs/Tools in the filesystem with yocto or cross-compile
-> [Reference: Setup jenkins env](https://github.com/liuwaylong/ltp/wiki/Reference:-Setup-jenkins-env)
-* How to set the jenkins build environment(cross-compile environment which was used in AGL Fuego)
 > [Reference: Setup test server](https://github.com/liuwaylong/ltp/wiki/Reference:-Setup-test-server)
 * How to setup the LTP test server for those network related testcases.
