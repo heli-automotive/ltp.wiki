@@ -59,50 +59,64 @@
 						
 	   Package(automake/autoconf/m4-1.4.7) should be installed first.  
 	   Commands:[On VM]  
-	   -> apt-get install automake  
-	   -> apt-get install autoconf  
+	   $ apt-get install automake  
+	   $ apt-get install autoconf  
 								
 	   Make sure package(libtirpc) have installed before compile.(* Important)  
-	   > apt-get install libtirpc-dev  
+	   $ apt-get install libtirpc-dev  
 									
 	   Download and install the LTP:(if no git installed, do "apt-get install git" first)  
-	   > mkdir /home/extend/  
-	   > cd /home/extend/  
-	   > git clone https://github.com/linux-test-project/ltp.git  	
-	   > cd ./ltp  
-	   > make autotools  
-	   > ./configure --prefix=/home/extend/target_bin/  
-	   > make  
-	   > make install  
-	   > cp -r ./target_bin ../  		
+	   $ mkdir /home/extend/  
+	   $ cd /home/extend/  
+	   $ git clone https://github.com/linux-test-project/ltp.git  	
+	   $ cd ./ltp  
+	   $ make autotools  
+	   $ ./configure --prefix=/home/extend/target_bin/  
+	   $ make  
+	   $ make install  
+	   $ cp -r ./target_bin ../  		
 							
 	   Next, some service should be installed on Ubuntu16.04.  	
 		
 	   Some Packages should be installed first.  
-	   > apt-get install nfs-kernel-server  
+	   $ apt-get install nfs-kernel-server 
+	   $ apt-get install telnetd cfingerd rdist rsync
+	   $ apt-get install udhcpd lightttpd xinetd rpcbind rstatd
 								
-	   Second, the server must be setup to allow the client to connect using		
+	2) Second, the server must be setup to allow the client to connect using		
 	   the "r" commands, such as rsh/ssh without password.			
 									
 	   commands: [executed on M3]						
-	   > ssh-keygen -t rsa						
-	   > scp ~/.ssh/id_rsa.pub  username@server-ip:/root/.ssh/authorized_keys		
+	   $ ssh-keygen -t rsa						
+	   $ scp ~/.ssh/id_rsa.pub  username@server-ip:/root/.ssh/authorized_keys		
 	      * username@server-ip : E.G. root@192.168.10.11	
-	   > ssh 192.168.10.11 ls							
+	   $ ssh 192.168.10.11 ls							
 	      * The filename on ubuntu16.04(/home/root) listed on console and 	
-	      * no password needed.				
+	      * no password needed.	
+           $ echo "192.168.10.11 $HOSTNAME-SERVER" >> /etc/hosts
+           # $HOSTNAME is the hostname of server(here should be "ubuntu-Virtural-box" in this example)			
 								
 	   Add /home/extend/target_bin/testcase/bin to $PATH:			
 	   commands: [Execute on Ubuntu16.04]				
-	   > export PATH=/home/extend/target_bin/testcase/bin:$PATH	
+	   $ echo "/home/extend/target_bin/testcase/bin" > /etc/profile
+           $ echo "192.168.10.11 $HOSTNAME-SERVER" >> /etc/hosts
+           # $HOSTNAME is the hostname of client(here should be "m3ulcb" in this example)
+           $ echo "m3ulcb root" > /root/.rhosts
 									
 	2.2 Client Software Environment:						
 	The client service is a bit difficult to install/start.		
 	1) lighttpd: install httpd-server on client. 			
 	2) rpcbind/portmap/nfs: install the rpc/nfs-service on client.	
 	3) ftp/vsftpd: install the ftp client and server on client.	
-		… … 							
-								
-	3. Test Sample:						
-	> cd /home/extend/target_bin	
-	> ./runltp -f math				
+	   … … (Refer to page:"Introduction of Tests, you'll know which packages should be installed)							
+	
+        Start the services before test start,[executed on M3]		
+          $ systemctl start rpcbind
+          $ systemctl start crond
+          $ systemctl start vsftpd
+          $ systemctl start lighttpd
+          $ systemctl start xinetd
+					
+	3. Test Sample:	[executed on Server]					
+	$ cd /home/extend/target_bin	
+	$ ./runltp -f math				
