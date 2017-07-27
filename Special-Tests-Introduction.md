@@ -11,6 +11,11 @@ The modules cannot be built in jenkins cross-compile env which need the kernel b
 2. find the device node(For example, "/dev/sda1" here)
 3. modify your target board config, change variable $LTP_BLOCK_DEVICE_500MB=/dev/sda1
 
+### SMACK setup
+1. $ mkdir /smack
+2. $ echo "smackfs    /smack    smackfs    defaults    0    0" > /etc/fstab
+3. $ mount -a
+
 1. CGROUP
 
 2. NUMA
