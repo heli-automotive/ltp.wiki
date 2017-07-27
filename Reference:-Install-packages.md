@@ -5,7 +5,7 @@ According to page named "Introduction of Tests", we can know that "libcap" shoul
 Now, we can rebuild the rootfs in which libcap installed.  
 There are 3 ways to rebuild the target package.  
 
-### 1. build with cross-compile  
+### 1. Build with cross-compile  
 >   If you want to build the kernel with cross-compile, the following things will be necessary.  
 >   `1. Cross-compile environment`  
 
@@ -26,7 +26,7 @@ There are 3 ways to rebuild the target package.
 1.4 copy libs/tools to jenkins cross-compile sysroot  
 　　`$ rsync -rl ./tmp/work/aarch64-agl-linux/libcap/2.24-r0/image/* USER_NAME@JENKINS_IP:/POKY_SYSROOT_PATH` 
 
-### 2. build with yocto.  
+### 2. Build with yocto.  
 >   If you want to build the kernel with yocto, the following things will be necessary.  
 >   `1. yocto build env`  
   
@@ -49,7 +49,7 @@ There are 3 ways to rebuild the target package.
 1.3 copy libs/tools to jenkins cross-compile sysroot  
 　　`$ rsync -rl ./tmp/work/aarch64-agl-linux/libcap/2.24-r0/image/* USER_NAME@JENKINS_IP:/POKY_SYSROOT_PATH`  
 	
-### 3. rebuild the rootfs with agl-demo-platform-qa  
+### 3. Rebuild the rootfs with agl-demo-platform-qa  
 　　# add your package name to variable $RDEPENDS_packagegroup-ivi-common-test-ltp in  
 　　# file named $(YOCTO_ROOT)/meta-agl/meta-ivi-common/recipes-test/packagegroups/packagegroup-ivi-common-test.bb  
 　　`$ bitbake agl-demo-platform-qa(To be verified)`  
