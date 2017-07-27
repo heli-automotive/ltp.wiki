@@ -7,13 +7,44 @@ Now, each testset was introduced in this page about the kernel configuration and
 `just skip this testset.`[Reason](https://github.com/linux-test-project/ltp/issues/63)  
 * containers  
 `CONFIG_VETH=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
+`CONFIG_IPV6*=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)   
+* filecaps  
+`libcap`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+* cap_bounds  
+`libcap`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)  
+* dio  
+`dio04 cannot PASS`[ Reason](xxx)  
+`dio10 cannot PASS`[ Reason](xxx)    
+* fs  
+`CONFIG_QFMT_V1=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
+`CONFIG_QFMT_V2=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
+`CONFIG_ISO9660_FS=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
+`e2fsprogs`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)     
+`mkisofs`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+* fs_ext4  
+`e2fsprogs`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)   
+[Target setup](https://github.com/liuwaylong/ltp/wiki/Special-Tests-Introduction#need-big-block-devices--5gb)   
+* fs_readonly  
+`e2fsprogs`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+* hugetlb  
+`hugeshmat04 cannot PASS`  
+* hyperthreading  
+`ht_interrupt cannot PASS`  
+* ima  
+`CONFIG_IMA=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
+`auditd`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)   
+[Target setup](https://github.com/liuwaylong/ltp/wiki/Special-Tests-Introduction/_edit#ima-setup) 
+* input  
+`CONFIG_INPUT_UINPUT=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
 * admin_tools  
 `CONFIG_EXT3_FS_POSIX_ACL=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
 `at`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)  
 `crond`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
-* cap_bounds  
-`libcap`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)  
+`expect`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)   
 * commands  
+`CONFIG_XFS_FS=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
+`CONFIG_NTFS_FS=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)   
+`CONFIG_MINIX_FS=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)      
 `gcc`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
 `cron`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
 `gzip`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
@@ -21,7 +52,16 @@ Now, each testset was introduced in this page about the kernel configuration and
 `dosfstools`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
 `ntfs`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
 `btrfs-tools`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
-`LTP`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+`LTP`[Description](https://github.com/liuwaylong/ltp/wiki/Special-Tests-Introduction/_edit#ltp-installed-on-target)        
+`logrotate`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+`libpopt-dev`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+`cpio`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)     
+`unzip`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+`which`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+`xfsprogs`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+`exfat-utils`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+`fuse-exfat`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+`ntfs-3g-ntfsprogs`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
 * controllers  
 `CONFIG_CGROUPS=y  `[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
 `CONFIG_CGROUP_DEBUG=y `[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
@@ -37,48 +77,20 @@ Now, each testset was introduced in this page about the kernel configuration and
 `CONFIG_CGROUP_SCHED=y  `[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
 `CONFIG_CGROUP_MEM_RES_CTLR=y  `[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
 `CONFIG_LOCKDEP=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)     
-* dio  
-`dio04 cannot PASS`[ Reason](xxx)  
-`dio10 cannot PASS`[ Reason](xxx)    
-* filecaps  
-`libcap`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
-* fs  
-`CONFIG_QFMT_V1=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
-`CONFIG_QFMT_V2=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
-`CONFIG_ISO9660_FS=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
-`e2fsprogs`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)     
-`mkisofs`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
-* fs_ext4  
-`e2fsprogs`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)   
-* fs_readonly  
-`e2fsprogs`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
-* hugetlb  
-`hugeshmat04 cannot PASS`  
-* hyperthreading  
-`ht_interrupt cannot PASS`  
-* ima  
-`CONFIG_IMA=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
-`auditd`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
-* input  
-`CONFIG_INPUT_UINPUT=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
 * kernel_misc  
 `CONFIG_ZRAM=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
 `CONFIG_LOCK_TORTURE_TEST=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
 `CONFIG_TORTURE_TEST=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
-`LTP`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+`LTP`[Description](https://github.com/liuwaylong/ltp/wiki/Special-Tests-Introduction/_edit#ltp-installed-on-target)        
 * ltplite  
 `e2fsprogs`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
 `libattr1-dev`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
 `libkeyutils-dev`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+[Target setup](https://github.com/liuwaylong/ltp/wiki/Special-Tests-Introduction#need-big-block-devices--500mb)  
 * mm  
-`After set overcommit_ratio=0, the CommitLimit changes to 0.`  
-`CommitLimit = SWAP + MemTotal*overcommit_ratio/100 (but it should works only when overcommit_ratio=2)`  
-`CommitLimit = physical-mem * overcommit_ratio(default: 50%, this case:0% ) + swap;`  
-`$ dd if=/dev/zero  of=./swapfile bs=1M count=2048`  
-`$ mkswap ./swapfile`  
-`$ swapon ./swapfile`  
+[Target setup](https://github.com/liuwaylong/ltp/wiki/Special-Tests-Introduction/_edit#swap-related)
 * modules  
-`LTP`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+`LTP`[Description](https://github.com/liuwaylong/ltp/wiki/Special-Tests-Introduction/_edit#ltp-installed-on-target)    
 * net.features  
 `CONFIG_NET_SCHED=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
 `CONFIG_NET_SCH_NETEM=m  `[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
@@ -130,25 +142,31 @@ Now, each testset was introduced in this page about the kernel configuration and
 `test server`[ Server](https://github.com/liuwaylong/ltp/wiki/Reference:-Setup-test-server)   
 * network_commands  
 `vsftpd`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+* syscalls  
+`e2fsprogs`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+`libattr1-dev`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+`libkeyutils-dev`[ Package](https://github.com/liuwaylong/ltp/wiki/Reference:-Install-packages)    
+[Target setup](https://github.com/liuwaylong/ltp/wiki/Special-Tests-Introduction#need-big-block-devices--500mb)  
+* tracing  
+`CONFIG_FTRACE*=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
 * nptl  
-* numa  
 * pipes  
-* power_management_tests  
-* power_management_tests_exclusive  
 * pty  
 * quickhit  
 * sched  
 * scsi_debug.part1  
 * securebits  
 * smack  
+`CONFIG_SECURITY_SMACK=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
+`CONFIG_DEFAULT_SECURITY_SMACK=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
+`CONFIG_DEFAULT_SECURITY="smack"`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)   
+[Target setup](https://github.com/liuwaylong/ltp/wiki/Special-Tests-Introduction#smack-setup) 
+https://github.com/liuwaylong/ltp/wiki/Special-Tests-Introduction#ima-setup
 * stress.part1  
 * stress.part2  
 * stress.part3  
-* syscalls  
 * syscalls-ipc  
 * timers  
-* tpm_tools  
-* tracing  
 * cpuhotplug   
 * connectors  
 * crashme  
@@ -158,8 +176,6 @@ Now, each testset was introduced in this page about the kernel configuration and
 * fs_bind  
 * fsx  
 * io  
-* io_cd  
-* io_floppy  
 * ipc  
 * ltp-aio-stress.part1  
 * ltp-aio-stress.part2  
@@ -171,9 +187,28 @@ Now, each testset was introduced in this page about the kernel configuration and
 * lvm.part2  
 * math  
 * net_stress.broken_ip  
+`CONFIG_VETH=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
+`CONFIG_IPV6*=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)   
 * net_stress.interface  
+`CONFIG_VETH=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
+`CONFIG_IPV6*=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)   
 * net_stress.ipsec_icmp  
+`CONFIG_VETH=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
+`CONFIG_IPV6*=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)   
 * net_stress.ipsec_tcp  
+`CONFIG_VETH=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
+`CONFIG_IPV6*=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)   
 * net_stress.ipsec_udp  
+`CONFIG_VETH=m`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)    
+`CONFIG_IPV6*=y`[ Kernel](https://github.com/liuwaylong/ltp/wiki/Reference:-Configure-the-kernel)   
+* io_cd  
+* io_floppy  
+* numa  
+* tpm_tools  
+`Need TPM Chip`  
+* power_management_tests  
+`Not support arm/arm64`  
+* power_management_tests_exclusive  
+`Not support arm/arm64`  
 
 Refer to page: M3_CONFIG_SETTING fot more detail.
