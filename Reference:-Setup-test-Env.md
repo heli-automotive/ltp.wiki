@@ -36,17 +36,7 @@
 	 export LHOST_IFACES="eth1 eth2" 		              # Interface of Test Link 0/1 on M3.  
 	 export RHOST_IFACES="enx004c00002788 enx000ec6c5b2fe"        # Interface of Test Link 0/1 on Ubuntu.  				
 	 export LTP_RSH=ssh  
-									
-	 export NS_DURATION=30  
-	 export NS_TIMES=30  
-	 export CONNECTION_TOTAL=30  
-	 export IP_TOTAL=1000  
-	 export IP_TOTAL_FOR_TCPIP=2000  
-	 export ROUTE_TOTAL=1000  
-	 export MTU_CHANGE_TIMES=100  
-	 export IF_UPDOWN_TIMES=1000  
-	 export MCASTNUM_HEAVY=4000  
-	 … …  							
+	Apply those environment before test start(You can add those to the target board config)						
 									
 	2. Software:  
 	This is about the sofrware environment configuration on Server/Client. 
@@ -71,10 +61,10 @@
 	   $ git clone https://github.com/linux-test-project/ltp.git  	
 	   $ cd ./ltp  
 	   $ make autotools  
-	   $ ./configure --prefix=/home/extend/target_bin/  
+	   $ ./configure --prefix=$SETTING_PATH/target_bin/  
+	   # $SETTING_PATH should be same with the variable "$JTA_HOME/jta.LTP" your target board config
 	   $ make  
-	   $ make install  
-	   $ cp -r ./target_bin ../  		
+	   $ make install		
 							
 	   Next, some service should be installed on Ubuntu16.04.  	
 		
@@ -116,7 +106,78 @@
           $ systemctl start vsftpd
           $ systemctl start lighttpd
           $ systemctl start xinetd
+
+          $ touch /var/log/messages
+          $ echo 'OPTIONS="-O /var/log/messages"' >> /etc/default/busybox-syslog
+          $ systemctl restart syslog
 					
-	3. Test Sample:	[executed on Server]					
+	3. Test Sample to check if LTP installed successful on the server: [executed on Server]					
 	$ cd /home/extend/target_bin	
-	$ ./runltp -f math				
+	$ ./runltp -f math
+
+	4. How to login and set IP automatically on M3		
+	Background:						
+	It'll be convenient if users can login and set the IP automatically when the machine started each time.	
+	M3 now use systemd to initialize the system and launcher the necessary service/application.											
+	So, the work should be done under systemd.											
+										
+	4.1. Set auto-login on M3.											
+	  1) Goto the folder named "/etc/systemd/system/getty.target.wants/"											
+	      root@m3ulcb:/# cd /etc/systemd/system/getty.target.wants/
+	      root@m3ulcb:/etc/systemd/system/getty.target.wants/# ls
+	      getty@tty1.service  serial-getty@ttySC0.service"													
+												
+	  2) Modify the file "serial-getty@ttySC0.service"											
+	      root@m3ulcb:/etc/systemd/system/getty.target.wants/# vi ./serial-getty@ttySC0.service										
+	      # Add "-a root" in line24, as follows,										
+	      Before: 										
+	        Environment="TERM=xterm"										
+	        ExecStart=-/sbin/agetty -8 -L %I 115200 $TERM										
+		Type=idle										
+	      After:   										
+		Environment="TERM=xterm"										
+		ExecStart=-/sbin/agetty -8 -L -a root %I 115200 $TERM										
+		Type=idle
+										
+	  3) Now, you can restart your M3. 											
+	     You'll find the M3 can login automatically. In other word, it's no need to type "root" manually 
+	     if you're using serial console.											
+												
+	4.2. Set auto-IP on M3.											
+	  1) First, we should write an script(named "ipsetting.sh" as follows) to set IP on M3.											
+	      root@m3ulcb:/# cat /bin/ipsetting.sh
+	      #!/bin/sh
+		
+	      sleep 5
+	      ifconfig eth0 192.168.10.6
+	      root@m3ulcb:/# ls -l /bin/ipsetting.sh
+	      -rwxrwxrwx. 1 root root 46 Jan 19 04:18 /bin/ipsetting.sh"										
+								
+	      Note: For "ifconfig eth0 192.168.10.6" in this script, "eth0" and "192.168.10.6" should be your own
+		    expected value here.										
+		    In roder to check if the script can works well, now, you can run "ipsetting.sh" manually, 
+		    then check the IP.										
+	  2) Then, write a service(named "ipsetting.service" as follows) which should be executed automatically 
+	     when the system started.											
+	      root@m3ulcb:/# cat /lib/systemd/system/ipsetting.service
+	      [Unit]
+	      Description=IP Setting
+	      After=network.target
+		
+	      [Service]
+	      ExecStart=/bin/ipsetting.sh
+		
+	      [Install]
+	      WantedBy=multi-user.target
+	      root@m3ulcb:/# systemctl enable /lib/systemd/system/ipsetting.service
+	      Created symlink from /etc/systemd/system/multi-user.target.wants/ipsetting.service to 
+	      /lib/systemd/system/ipsetting.service
+	      root@m3ulcb:/# ls /etc/systemd/system/multi-user.target.wants/
+	      afm-system-daemon.service  busybox-klogd.service  crond.service         ipsetting.service       
+	      rc.pvr.service   vsftpd.service     audiomanger.service busybox-syslog.service cynara.service
+	      ofono.service    remote-fs.service  weston.service avahi-daemon.service connman.service  
+	      dnsmaso.service  splash-quit.service  tcf-agent.service"										
+									
+	  3) Now, you can restart your M3. 											
+	     You'll find the M3 can set the IP automatically. In other word, it's no need to set IP manually each time
+	     the M3 restarted.												
