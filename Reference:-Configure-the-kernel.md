@@ -34,7 +34,7 @@ There are 2 ways to rebuild the kernel image.
 　　`$ cp /arch/arm64/boot/Image root@TARGET_BOARD_IP:/boot/  `  
 　　`$ rsync -rl $PWD/release/lib/modules/$(uname -r)/* root@TARGET_BOARD_IP:/lib/modules/`    
 
-### 2.　build with yocto.  
+### 2.　Build with yocto.  
 > If you want to build the kernel with yocto, the following things will be necessary.  
 > 　　`1. yocto build env`  
   
@@ -52,7 +52,7 @@ There are 2 ways to rebuild the kernel image.
 1.4　rebuild the kernel and rootfs  
 　　`$ bitbake agl-demo-platform`  
 	
-### 3　Flash the new kernel image and rootfs to target board. 
+### 3.　Flash the new kernel image and rootfs to target board. 
 　　Refer to [AGL Doc](http://docs.automotivelinux.org/docs/getting_started/en/dev/)
     
 
