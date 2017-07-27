@@ -1,8 +1,9 @@
-If you have seen the page named "Introduction of Tests", you will know which kernel config should be set.  
+If you have seen the page named "Introduction of Tests", you will know which kernel config should be set. 
+ 
 We use test "can" as the example in this chapter. In other words, suppose we want to do the test named "can".  
 According to page named "Introduction of Tests", we can know that "CONFIG_CAN_VCAN=m" should be set.  
-
 Now, we can rebuild the kernel image in which CONFIG_CAN_VCAN=m.  
+
 There are 2 ways to rebuild the kernel image.  
 
 ### 1.　build with cross-compile.  
@@ -51,6 +52,7 @@ There are 2 ways to rebuild the kernel image.
 1.4　rebuild the kernel and rootfs  
 　　`$ bitbake agl-demo-platform`  
 	
-1.5　flash the new kernel image and rootfs to target board.  
+### 3　Flash the new kernel image and rootfs to target board. 
+　　Refer to [AGL Doc](http://docs.automotivelinux.org/docs/getting_started/en/dev/)
     
 
