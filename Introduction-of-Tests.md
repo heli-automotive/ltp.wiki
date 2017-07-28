@@ -1,3 +1,6 @@
+The tools/kernel-config will be built into agl-platform-demo-qa(still try now...), so, it's no need for you to read this page if you're using agl-platform-demo-qa.  
+This page only for people who using other distribution except agl-platform-demo-qa.
+
 There are 79 testsets in LTP which exist under folder named "runtest".  
 Now, each testset was introduced in this page about the kernel configuration and necessary packages.
   
