@@ -92,9 +92,10 @@
            $ echo "192.168.10.11 $HOSTNAME-SERVER" >> /etc/hosts
            # $HOSTNAME is the hostname of client(here should be "m3ulcb" in this example)
            $ echo "m3ulcb root" > /root/.rhosts
-           $ vi /etc/ssh//sshd_config
+           $ sudo vi /etc/ssh//sshd_config
            # change "PermitRootLogin prohibit-password" to "PermitRootLogin yes", 
            # which will allow remote terminal login via ssh with user "root".
+           $ sudo systemctl restart sshd
 									
 	2.2 Client Software Environment:						
 	The client service is a bit difficult to install/start.		
