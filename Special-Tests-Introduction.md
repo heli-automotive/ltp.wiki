@@ -53,7 +53,7 @@ The modules cannot be built in jenkins cross-compile env which need the kernel b
 
 `How to build the LTP related modules:(2 ways)`  
 `　　1. Build the modules manually and copy to the target.`  
-`　　2. Build the LTP within yocto and installed to the rootfs.`   
+`　　2. Build the LTP within yocto which should be installed to the rootfs.`   
 `　　　#About the second way, LTP cannot be built with modules`   
 `　　　#within yocto which need to be fixed.`   
 
@@ -68,3 +68,26 @@ The modules cannot be built in jenkins cross-compile env which need the kernel b
 5. Syscalls
 
 6. DMA
+
+tmp:(need introduced one by one)
+01. syscalls
+02. mm
+03. admin_tools
+04. commands
+05. controllers
+06. cpuhotplug
+07. ima
+08. kernel_misc
+09. ltplite
+10. modules
+11. net.features
+12. net.ipv6
+13. net.nfs
+14. net.rpc
+15. net.tcp_cmds
+16. net_stress.multicast
+17. net_stress.route
+18. network_commands
+19. rpc_tests
+20. stress.part3
+21. tirpc_tests
