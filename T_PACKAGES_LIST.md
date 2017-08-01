@@ -21,9 +21,9 @@
 `21. inetutils                         `   
 `22. iproute2                          `   
 `23. iputils                           `   
-`24. keyutils                          `   
+`24. keyutils*                          `   
 `25. libaio                            `   
-`26.libcap                            `   
+`26. libcap                            `   
 `27. libevent                          `   
 `28. libmpc                            `   
 `29. libnfsidmap                       `   
@@ -36,12 +36,12 @@
 `36. m4                                `   
 `37. make                              `   
 `38. mpfr                              `   
-`39. netkit-ftp                        `   
-`40. netkit-rpc                        `   
-`41. netkit-rsh                        `   
-`42. netkit-rusers                     `   
-`43. netkit-rwho                       `   
-`44. netkit-telnet                     `   
+`39. netkit-ftp*                       `   
+`40. netkit-rpc*                        `   
+`41. netkit-rsh*                        `   
+`42. netkit-rusers*                     `   
+`43. netkit-rwho*                       `   
+`44. netkit-telnet*                     `   
 `45. net-tools                         `   
 `46. nfs-utils                         `   
 `47. ntfs-3g-ntfsprogs                 `   
@@ -51,7 +51,7 @@
 `51. quota                             `   
 `52. rdist                             `   
 `53. rpcbind                           `   
-`54. schily                            `   
+`54. schily*                            `   
 `55. sudo                              `   
 `56. tar                               `   
 `57. tcl                               `   
@@ -62,7 +62,7 @@
 `62. util-linux                        `   
 `63. vsftpd                            `   
 `64. which                             `   
-`65. xfsprogs                          `   
+`65. xfsprogs*                          `   
 `66. xinetd                            `   
 `67. zip                               `   
 `68. zlib                              `   
