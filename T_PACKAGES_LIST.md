@@ -6,7 +6,7 @@
 `06. cmake                      `   
 `07. cpio                       `   
 `08. cronie                     `   
-`09. dnsmasq                    `   
+`09. dnsmasq*                    `   
 `10. dosfstools                 `   
 `11. e2fsprogs                  `   
 `12. exfat-utils                `   
@@ -49,7 +49,7 @@
 `49. parted                            `   
 `50. perl                              `   
 `51. quota                             `   
-`52. rdist                             `   
+`52. rdist*                             `   
 `53. rpcbind                           `   
 `54. schily*                            `   
 `55. sudo                              `   
