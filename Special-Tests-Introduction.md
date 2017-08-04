@@ -5,16 +5,19 @@ The modules cannot be built in jenkins cross-compile env which need the kernel b
 `1. insert a SD-card more 5GB`  
 `2. find the device node(For example, "/dev/sda1" here)`  
 `3. modify your target board config, change variable $LTP_BLOCK_DEVICE_5GB=/dev/sda1`  
+`# ./runltp -f xxx -z /dev/sda1` 
 
 ### Need big block devices > 500MB
 `1. insert a SD-card more 500MB`  
 `2. find the device node(For example, "/dev/sda1" here)`  
 `3. modify your target board config, change variable $LTP_BLOCK_DEVICE_500MB=/dev/sda1`  
+`# ./runltp -f xxx -z /dev/sda1` 
 
 ### SMACK setup
 `1. $ mkdir /smack`  
 `2. $ echo "smackfs    /smack    smackfs    defaults    0    0" > /etc/fstab`  
 `3. $ mount -a`  
+`# step1-3 were written to the script named "script_smack.sh"`
 
 ### IMA setup
 `$ su -c 'mount -o remount,rw,iversion /home'`
@@ -54,8 +57,15 @@ The modules cannot be built in jenkins cross-compile env which need the kernel b
 `How to build the LTP related modules:(2 ways)`  
 `　　1. Build the modules manually and copy to the target.`  
 `　　2. Build the LTP within yocto which should be installed to the rootfs.`   
-`　　　#About the second way, LTP cannot be built with modules`   
-`　　　#within yocto which need to be fixed.`   
+`　　　# About the second way, LTP cannot be built with modules`   
+`　　　# within yocto which need to be fixed.`   
+
+### TESTSET: network_commands
+`Description: `  
+`　　1. apply my patch(ssh_setup).`  
+`　　2. run the script named "script_network_commands.sh"`  
+`　　　2.1 the script: used to add a file "/etc/ftpusers"`  
+`　　　2.2 the script: write "root" into the configuration file "/etc/ftpusers"`  
 
 1. CGROUP
 
