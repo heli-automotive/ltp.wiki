@@ -88,3 +88,22 @@ A包依赖内核的B配置项(如：CONFIG_IPV6)，
 如：rootfs里面放入了libcap一些动态库和头文件，想在编译出的交叉工具链也含有这个，需要额外做什么配置吗？ 
    〉可以在使用编译器的时候将rootfs的目录通过参数传递给编译器。例如：
       ${CC} --sysroot=${rootfs_dir}
+
+
+RDEPENDS_packagegroup-ivi-common-test-ltp += " \
+    initscripts-functions bind-utils binutils \
+    cronie dnsmasq expect inetutils-ftp inetutils-rsh \
+    iptables logrotate net-tools sysstat tcpdump vsftpd \
+    lighttpd audit autoconf automake bind btrfs-tools \
+    cmake cpio cronie dosfstools e2fsprogs exfat-utils \
+    expect fuse-exfat gcc glibc grep gzip hdparm \
+    inetutils iproute2 iputils libaio libcap \
+    libevent libmpc libnfsidmap libpam libtirpc lvm2 \
+    lzo m4 make mpfr net-tools nfs-utils ntfs-3g-ntfsprogs \
+    ossp-uuid parted perl quota rpcbind sudo tar tcl tcpdump \
+    tcp-wrappers traceroute unzip util-linux which  \
+    xinetd zip zlib netkit-ftp auditd \
+    netkit-rusers-server netkit-rusers-client \
+    netkit-rsh-server netkit-rsh-client \
+    netkit-rwho-server netkit-rwho-client \
+    "
