@@ -107,3 +107,13 @@ RDEPENDS_packagegroup-ivi-common-test-ltp += " \
     netkit-rsh-server netkit-rsh-client \
     netkit-rwho-server netkit-rwho-client \
     "
+
+CONFIG_QFMT_V1=m
+CONFIG_QFMT_V2=m
+CONFIG_ISO9660_FS=m
+CONFIG_CGROUP_NET_PRIO=y
+CONFIG_CGROUP_NET_CLASSID=y
+CONFIG_VXLAN
+CONFIG_INET_UDP_DIAG
+CONFIG_NET_SCHED
+CONFIG_DUMMY=m
