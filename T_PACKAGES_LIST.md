@@ -6,7 +6,7 @@
 `06. cmake                      `   
 `07. cpio                       `   
 `08. cronie                     `   
-`09. dnsmasq*                    `   
+`09. dnsmasq                    `   
 `10. dosfstools                 `   
 `11. e2fsprogs                  `   
 `12. exfat-utils                `   
@@ -36,11 +36,11 @@
 `36. m4                                `   
 `37. make                              `   
 `38. mpfr                              `   
-`39. netkit-ftp*                       `   
+`39. netkit-ftp                       `   
 `40. netkit-rpc*                        `   
-`41. netkit-rsh*                        `   
-`42. netkit-rusers*                     `   
-`43. netkit-rwho*                       `   
+`41. netkit-rsh(-server -client)      `   
+`42. netkit-rusers(-server -client)      `   
+`43. netkit-rwho(-server -client)      `   
 `44. netkit-telnet*                     `   
 `45. net-tools                         `   
 `46. nfs-utils                         `   
@@ -49,9 +49,9 @@
 `49. parted                            `   
 `50. perl                              `   
 `51. quota                             `   
-`52. rdist*                             `   
+`52. rdist(not exist)                 `   
 `53. rpcbind                           `   
-`54. schily*                            `   
+`54. schily(not exist)                 `   
 `55. sudo                              `   
 `56. tar                               `   
 `57. tcl                               `   
@@ -62,7 +62,7 @@
 `62. util-linux                        `   
 `63. vsftpd                            `   
 `64. which                             `   
-`65. xfsprogs*                          `   
+`65. xfsprogs*(blacklist, upgrade what?)`   
 `66. xinetd                            `   
 `67. zip                               `   
 `68. zlib                              `   
