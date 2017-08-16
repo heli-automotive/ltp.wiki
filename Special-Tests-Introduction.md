@@ -13,6 +13,12 @@ The modules cannot be built in jenkins cross-compile env which need the kernel b
 `3. modify your target board config, change variable $LTP_BLOCK_DEVICE_500MB=/dev/sda1`  
 `# ./runltp -f xxx -z /dev/sda1` 
 
+### Need extra space > 1.5GB  
+`TESTSET:  scsi_debug.part1`  
+`TESTCASE: gf*15`  
+`if "-d $ext4_fs" > 1.5GB?`  
+`if "-d $ext2_fs" > 0.3GB?`  
+
 ### SMACK setup
 `1. $ mkdir /smack`  
 `2. $ echo "smackfs    /smack    smackfs    defaults    0    0" > /etc/fstab`  
