@@ -1,4 +1,10 @@
-`uuid-runtime / keyutils / libc-bin / curl       `   
+`uuid-runtime(uuidgen) / keyutils(keyctl) / libc-bin(getconf)        `    
+`curl / finger / rdist       `  
+
+net_stress.appl: (make directory first and install "curl" will be okay)  
+`mkdir /root`  
+`mkdir /var/ftp`  
+`mkdir /var/ftp/pub`  
 
 `01. audit                      `   
 `02. autoconf                   `   
