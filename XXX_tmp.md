@@ -150,6 +150,12 @@ LTP built with modules:
 `cd ./testcases/kernel/module/delete_module/`    
 `make -C ${STAGING_KERNEL_BUILDDIR} M=$PWD modules`    
 `cd -`  
+`make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/kernel/module/delete_module/ modules`  
+`make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/kernel/firmware/fw_load_kernel/ modules`  
+`make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/kernel/device-drivers/acpi/ modules`  
+`make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/kernel/device-drivers/block/block_dev_kernel/ modules`  
+`make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/kernel/device-drivers/uaccess/ modules`  
+`make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/commands/insmod/ modules`  
 
 Copy modules to "/tmp/jta.LTP/target_bin/testcases/bin" from "/opt/ltp/"  
 `cp $(find /opt/ltp/ -name *.ko) /tmp/jta.LTP/target_bin/testcases/bin`  
