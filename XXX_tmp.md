@@ -155,7 +155,15 @@ LTP built with modules:
 `make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/kernel/device-drivers/acpi/ modules`  
 `make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/kernel/device-drivers/block/block_dev_kernel/ modules`  
 `make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/kernel/device-drivers/uaccess/ modules`  
-`#make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/commands/insmod/ modules`  
+`#make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/commands/insmod/ modules` 
+./testcases/kernel/device-drivers/tbio/tbio_kernel/
+./testcases/kernel/device-drivers/pci/tpci_kernel/ 
 
 Copy modules to "/tmp/jta.LTP/target_bin/testcases/bin" from "/opt/ltp/"  
 `cp $(find /opt/ltp/ -name *.ko) /tmp/jta.LTP/target_bin/testcases/bin`  
+
+Net_stress.appl：  
+`mkdir /var/lib/ftp`  
+`chmod 755 /var/ftp`  
+`code: vsftpd.conf & -> /etc/vsftpd.conf &; or "anon_root=/var/ftp" >> vaftpd.conf`  
+`echo "server.use-ipv6=\"enable\"" >> /etc/lighttpd.conf`    
