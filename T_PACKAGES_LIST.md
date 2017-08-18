@@ -6,7 +6,7 @@
 `dnsmasq(port53 in use) / mc_commo(not know error)`  
 `tcp_cmds(xinet.d config?) / tpc&udp(???)`  
 `cpuhotplug / ltplite / net.nfs / net.rpc / net.rpc_tests / net.tirpc_tests`  
-`net_stress.multicast / net_stress.route`    
+`net_stress.multicast / net_stress.route / ethtool`    
 
 net_stress.appl: (make directory first and install "curl" will be okay)  
 `mkdir /root`  
