@@ -167,3 +167,12 @@ Net_stress.appl：
 `chmod 755 /var/ftp`  
 `code: vsftpd.conf & -> /etc/vsftpd.conf &; or "anon_root=/var/ftp" >> vaftpd.conf`  
 `echo "server.use-ipv6=\"enable\"" >> /etc/lighttpd.conf`    
+
+
+
+`1000-2000; error kernel config`  
+`-> 1. test delete 1000-1500; building~ (build error not occurred)`  
+`-> 2. test delete 1000-1200; building~ (build error occurred)`  
+`-> 3. test delete 1200-1300; building~ (build error not occurred)`  
+`-> 4. test delete 1200-1250; building~ (build error occurred)`  
+`-> 5. test delete 1250-1270; building~ (build error not occurred)`  
