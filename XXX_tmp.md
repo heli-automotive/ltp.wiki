@@ -168,7 +168,8 @@ Net_stress.appl：
 `code: vsftpd.conf & -> /etc/vsftpd.conf &; or "anon_root=/var/ftp" >> vaftpd.conf`  
 `echo "server.use-ipv6=\"enable\"" >> /etc/lighttpd.conf`    
 
-
+net_stress.multicast:(run the command below on test-server)
+`echo 21299200 > /proc/sys/net/core/wmem_default`  
 
 `1000-2000; error kernel config`  
 `-> 1. test delete 1000-1500; building~ (build error not occurred)`  
