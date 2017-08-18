@@ -1,5 +1,12 @@
-`uuid-runtime(uuidgen) / keyutils(keyctl) / libc-bin(getconf)        `    
-`curl / finger / rdist       `  
+`uuid-runtime(uuidgen) / keyutils(keyctl) / libc-bin(getconf)    `    
+`curl / finger / rdist / gcc / mail / mkfs.ntfs / mkfs.minix     `  
+`lock_torture(dmesg modify error) / ltp_tbio.ko / ltp_tpci.ko    `  
+`swapping01(commands: Not enough swap) / sendfile01(net.ipv6: syntax error)`  
+`traceroute01(net.ipv6: ethx modify error) / dhcpd(dhclient failed) `  
+`dnsmasq(port53 in use) / mc_commo(not know error)`  
+`tcp_cmds(xinet.d config?) / tpc&udp(???)`  
+`cpuhotplug / ltplite / net.nfs / net.rpc / net.rpc_tests / net.tirpc_tests`  
+`net_stress.multicast / net_stress.route`    
 
 net_stress.appl: (make directory first and install "curl" will be okay)  
 `mkdir /root`  
