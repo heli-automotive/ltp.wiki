@@ -174,6 +174,11 @@ net_stress.multicast:(run the command below on test-server)
 controllers:
 `About the umount-script, cannot umount cpu,cpuacct if it cannot umounted clearly?`    
 
+admin_tools:  
+`rmdir /var/spool/cron/`  
+`mkdir /var/spool/cron/`  
+`chmod -R 777 /var/spool/cron/`  
+
 `1000-2000; error kernel config`  
 `-> 1. test delete 1000-1500; building~ (build error not occurred)`  
 `-> 2. test delete 1000-1200; building~ (build error occurred)`  
