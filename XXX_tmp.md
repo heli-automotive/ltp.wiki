@@ -154,10 +154,10 @@ LTP built with modules:
 `make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/kernel/firmware/fw_load_kernel/ modules`  
 `make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/kernel/device-drivers/acpi/ modules`  
 `make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/kernel/device-drivers/block/block_dev_kernel/ modules`  
-`make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/kernel/device-drivers/uaccess/ modules`  
-`#make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/commands/insmod/ modules` 
-./testcases/kernel/device-drivers/tbio/tbio_kernel/
-./testcases/kernel/device-drivers/pci/tpci_kernel/ 
+`make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/kernel/device-drivers/uaccess/ modules`   
+`#make -C ${STAGING_KERNEL_BUILDDIR} M=$(pwd)/testcases/commands/insmod/ modules`   
+./testcases/kernel/device-drivers/tbio/tbio_kernel/   
+./testcases/kernel/device-drivers/pci/tpci_kernel/  
 
 Copy modules to "/tmp/jta.LTP/target_bin/testcases/bin" from "/opt/ltp/"  
 `cp $(find /opt/ltp/ -name *.ko) /tmp/jta.LTP/target_bin/testcases/bin`  
@@ -168,10 +168,10 @@ Net_stress.appl：
 `code: vsftpd.conf & -> /etc/vsftpd.conf &; or "anon_root=/var/ftp" >> vaftpd.conf`  
 `echo "server.use-ipv6=\"enable\"" >> /etc/lighttpd.conf`    
 
-net_stress.multicast:(run the command below on test-server)
+net_stress.multicast:(run the command below on test-server)  
 `echo 21299200 > /proc/sys/net/core/wmem_default`  
 
-controllers:
+controllers:  
 `About the umount-script, cannot umount cpu,cpuacct if it cannot umounted clearly?`    
 
 admin_tools:  
