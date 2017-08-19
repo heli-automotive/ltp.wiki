@@ -171,6 +171,9 @@ Net_stress.appl：
 net_stress.multicast:(run the command below on test-server)
 `echo 21299200 > /proc/sys/net/core/wmem_default`  
 
+controllers:
+`About the umount-script, cannot umount cpu,cpuacct if it cannot umounted clearly?`    
+
 `1000-2000; error kernel config`  
 `-> 1. test delete 1000-1500; building~ (build error not occurred)`  
 `-> 2. test delete 1000-1200; building~ (build error occurred)`  
