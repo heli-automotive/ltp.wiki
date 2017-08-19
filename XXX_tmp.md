@@ -163,6 +163,7 @@ Copy modules to "/tmp/jta.LTP/target_bin/testcases/bin" from "/opt/ltp/"
 `cp $(find /opt/ltp/ -name *.ko) /tmp/jta.LTP/target_bin/testcases/bin`  
 
 Net_stress.appl：  
+`mkdir /root`  
 `mkdir /var/lib/ftp`  
 `chmod 755 /var/ftp`  
 `code: vsftpd.conf & -> /etc/vsftpd.conf &; or "anon_root=/var/ftp" >> vaftpd.conf`  
