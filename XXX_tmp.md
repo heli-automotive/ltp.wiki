@@ -186,3 +186,13 @@ admin_tools:
 `-> 3. test delete 1200-1300; building~ (build error not occurred)`  
 `-> 4. test delete 1200-1250; building~ (build error occurred)`  
 `-> 5. test delete 1250-1270; building~ (build error not occurred)`  
+
+
+while read dir; do	
+	dir_bak=${dir%=*}
+	grep $dir_bak config_db >> /dev/null
+	if [ $? -eq 0 ]; then
+		echo $dir >> ./config_common
+		echo $dir
+	fi		
+done < config_m3_yes
