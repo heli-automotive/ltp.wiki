@@ -1,6 +1,6 @@
-Now 2017/08/21:  
-`tc(iprout2) / mkfs.xfs / mkfs.exfat / mkfs.ntfs / mkfs.btrfs ` 
-`mkfs.minix / insmod01.ko / keyctl / rdist / finger ` 
+Now 2017/08/21:   
+`tc(iprout2) / mkfs.xfs / mkfs.exfat / mkfs.ntfs / mkfs.btrfs `   
+`mkfs.minix / insmod01.ko / keyctl / rdist / finger `   
 `CONFIG_ARCH_HAS_DMA_SET_COHERENT_MASK=y`  
 `CONFIG_TASK_XACCT=y`  
 `CONFIG_TASK_IO_ACCOUNTING=y`  
