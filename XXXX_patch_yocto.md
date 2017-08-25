@@ -7,7 +7,7 @@
 `file**: /meta-agl/meta-ivi-common/recipes-test/packagegroups/packagegroup-ivi-common-test.bb`  
 `contents**: `    
 `RDEPENDS_packagegroup-ivi-common-test-ltp += " \`  
-    `initscripts-functions bind-utils binutils \`  
+ `   initscripts-functions bind-utils binutils \`  
     `cronie dnsmasq expect inetutils-ftp inetutils-rsh \`  
     `iptables logrotate net-tools sysstat tcpdump vsftpd \`  
     `lighttpd audit autoconf automake bind btrfs-tools \`  
@@ -16,7 +16,7 @@
     `inetutils iproute2 iproute2-ss iputils libaio libcap \`  
     `libevent libmpc libnfsidmap libpam libtirpc lvm2 \`  
     `lzo m4 make mpfr net-tools nfs-utils ntfs-3g-ntfsprogs \`  
-    `ossp-uuid parted perl quota rpcbind sudo tar tcl tcpdump \`  
+    `ossp-uuid parted perl quota rpcbind sudo tar tcl tcpdump \`   
     `tcp-wrappers traceroute unzip which  \`  
     `xinetd zip zlib netkit-ftp auditd \`  
     `netkit-rusers-server netkit-rusers-client \`  
@@ -24,6 +24,7 @@
     `netkit-rwho-server netkit-rwho-client \`  
     `glibc util-linux util-linux-uuidgen gcc-symlinks \`  
     `glibc-utils curl shadow ntfsprogs ethtool \`  
+    `iproute2-tc \`   
 
 3. add kernel config files(.cfg):  
 `file**: /meta-agl/meta-agl-bsp/recipes-kernel/linux/linux-%.bbappend`  
